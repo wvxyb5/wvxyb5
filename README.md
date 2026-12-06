@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 700px)" srcset="assets/intro-mobile.svg">
-  <img src="assets/intro.svg" width="100%" alt="wyx5 · Cybersecurity Specialist and AI Engineer · Warsaw, Poland. Fedora 45, Ryzen 7 9800X3D, GeForce RTX 5070 Ti, 32 GB DDR5.">
+  <source media="(max-width: 700px)" srcset="assets/terminal-mobile.svg">
+  <img src="assets/terminal.svg" width="100%" alt="wyx5 · Cybersecurity Specialist and AI Engineer · Warsaw, Poland. Fedora 45, Ryzen 7 9800X3D, GeForce RTX 5070 Ti, 32 GB DDR5.">
 </picture>
 
 ### Cybersecurity
